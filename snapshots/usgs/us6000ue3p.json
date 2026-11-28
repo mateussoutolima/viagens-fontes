@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us6000ue3p",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M6.7 62 km NNW of Yelizovo, Russia",
+    "alerta": "Green",
+    "magnitude": 6.7,
+    "paises": "Russia",
+    "de": "2026-11-28",
+    "ate": "2026-11-28",
+    "lon": 158,
+    "lat": 53.7
+  },
+  "texto": "",
+  "coletado_em": "2026-11-28T19:52:06Z",
+  "hash": "96a9f8dbe84e104cfc100bdd6ef519b4039aa57e310eb1ca93371c1618cca1be"
+}

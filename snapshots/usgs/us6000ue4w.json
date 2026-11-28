@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us6000ue4w",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue4w",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.5 189 km N of Hicks Bay, New Zealand",
+    "alerta": "Green",
+    "magnitude": 5.5,
+    "paises": "New Zealand",
+    "de": "2026-11-28",
+    "ate": "2026-11-28",
+    "lon": 178.4,
+    "lat": -35.9
+  },
+  "texto": "",
+  "coletado_em": "2026-11-28T19:52:06Z",
+  "hash": "479397f14fd5db15e08b30a1765a48b511b94deb571e5be04eef2e885a2c72dc"
+}
