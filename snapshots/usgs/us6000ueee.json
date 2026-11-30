@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us6000ueee",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueee",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.6 287 km ESE of Attu Station, Alaska",
+    "alerta": "Green",
+    "magnitude": 5.6,
+    "paises": "Alaska",
+    "de": "2026-11-30",
+    "ate": "2026-11-30",
+    "lon": 177,
+    "lat": 51.8
+  },
+  "texto": "",
+  "coletado_em": "2026-11-30T09:43:14Z",
+  "hash": "d248eb38a8fe354579b85e6ca815f3f9d063cfbabd70aff40dd1f169595f80fe"
+}
