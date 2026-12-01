@@ -1,0 +1,22 @@
+{
+  "fonte": "us_state",
+  "chave": "JP",
+  "pais": "JP",
+  "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jpn.html",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2025-05-14",
+      "2026-11-29"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "in Japan.\nU.S. citizens should always exercise caution when traveling abroad. Use these general tips to stay safe.",
+      "depois": "in Japan.\nJapan is generally a safe destination for travelers.\nJapan regularly experiences earthquakes and tsunamis. Review our information on Weather and Natural Disasters in Japan.\nReview our Travel Guidance for Japan to learn how to prepare for a safe trip."
+    }
+  ],
+  "hash_antes": "7bee1c05db3406d60db2b9c86e0a270b84671ac4a249961ace19e1398208d8bb",
+  "hash_depois": "81b23860ca64bd5aa47d528bb8a2f519ca416c93c18d209dd1481164ac30c653",
+  "coletado_em": "2026-12-01T02:00:19Z"
+}

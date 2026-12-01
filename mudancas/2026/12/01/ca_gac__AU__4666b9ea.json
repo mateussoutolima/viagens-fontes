@@ -1,0 +1,22 @@
+{
+  "fonte": "ca_gac",
+  "chave": "AU",
+  "pais": "AU",
+  "url": "https://travel.gc.ca/destinations/australia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-11-27",
+      "2026-11-30"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Exercise normal security precautions\nNatural disasters and climate section – added information on El Niño",
+      "depois": "Exercise normal security precautions\nEditorial change"
+    }
+  ],
+  "hash_antes": "8582be29745e8e0197ffa0cb487cb92acc9b03f13879bf25d478d14c8dcecd99",
+  "hash_depois": "4666b9ea114987a79032d230ac1159d2b46908045592b7518093be49ffaa53a4",
+  "coletado_em": "2026-12-01T02:00:19Z"
+}
