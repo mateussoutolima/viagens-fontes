@@ -1,0 +1,22 @@
+{
+  "fonte": "ca_gac",
+  "chave": "PG",
+  "pais": "PG",
+  "url": "https://travel.gc.ca/destinations/papua-new-guinea",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-10-15",
+      "2026-12-01"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Avoid non-essential travel\nNatural disasters and climate section – added information on El Niño",
+      "depois": "Avoid non-essential travel\nThe Health section was updated - travel health information (Public Health Agency of Canada)"
+    }
+  ],
+  "hash_antes": "dfc002c0f9bf97fa08a4a23b3cd5acad856e5eae267dc5176acc6f0ed71c0fbc",
+  "hash_depois": "87706bacaab3955ee4b30c70d4162838275723875b583397796a50c3e0c180e0",
+  "coletado_em": "2026-12-02T02:26:48Z"
+}

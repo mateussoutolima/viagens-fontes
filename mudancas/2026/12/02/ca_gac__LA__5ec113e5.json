@@ -1,0 +1,22 @@
+{
+  "fonte": "ca_gac",
+  "chave": "LA",
+  "pais": "LA",
+  "url": "https://travel.gc.ca/destinations/laos",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-10-15",
+      "2026-12-01"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Exercise a high degree of caution (with regional advisories)\nNatural disasters and climate section – added information on El Niño",
+      "depois": "Exercise a high degree of caution (with regional advisories)\nThe Health section was updated - travel health information (Public Health Agency of Canada)"
+    }
+  ],
+  "hash_antes": "4a260c5f339c7f2ad7065fa0ab8af01a452143f1d9f0c0f33cbc8fcfd71dda87",
+  "hash_depois": "5ec113e559d17a6628a57a6bcc90b2ca5057f10276fbe6bb3fc5301ef86c3aa7",
+  "coletado_em": "2026-12-02T02:26:48Z"
+}

@@ -1,0 +1,22 @@
+{
+  "fonte": "ca_gac",
+  "chave": "AU",
+  "pais": "AU",
+  "url": "https://travel.gc.ca/destinations/australia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-11-30",
+      "2026-12-01"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Exercise normal security precautions\nEditorial change",
+      "depois": "Exercise normal security precautions\nThe Health section was updated - travel health information (Public Health Agency of Canada)"
+    }
+  ],
+  "hash_antes": "4666b9ea114987a79032d230ac1159d2b46908045592b7518093be49ffaa53a4",
+  "hash_depois": "e578f27c80fc4b17e9e1e9d49e56b555a63984351392b6088d10bf9f827e137d",
+  "coletado_em": "2026-12-02T02:26:48Z"
+}
