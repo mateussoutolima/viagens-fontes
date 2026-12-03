@@ -1,0 +1,21 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "CN",
+  "pais": "CN",
+  "url": "https://www.gov.uk/foreign-travel-advice/china",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-08-27",
+      "2026-12-02"
+    ],
+    "mudanca": [
+      "\"Updated information on Warnings and insurance\"",
+      "Updated information about visa requirements, including the extension of the visa free policy for entry to China up until the end of 2028 ('Entry requirements' page)."
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "cc898f2cbc3dcf5f6dea29d27668437a34bf5f45e3cc09facf15ebd3a410259b",
+  "hash_depois": "fd27904c961fd50bd129b2703f1a00d694a5fb35d4f82f36caf317d760990972",
+  "coletado_em": "2026-12-03T07:17:39Z"
+}

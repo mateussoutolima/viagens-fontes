@@ -1,0 +1,21 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "PG",
+  "pais": "PG",
+  "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-08-17",
+      "2026-12-02"
+    ],
+    "mudanca": [
+      "Updated information about interruptions to the supply of water and electricity (‘Warnings and insurance’ page).",
+      "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page)."
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "0b04535a07a6b3fc5fb72c3e105f52eaf176da49518fd07d24ce7c0d98fe1a84",
+  "hash_depois": "f01518d6f0b88f35ad703ab540c28554cf47c4dc95fef60d1fa25038800c7a53",
+  "coletado_em": "2026-12-03T07:17:39Z"
+}

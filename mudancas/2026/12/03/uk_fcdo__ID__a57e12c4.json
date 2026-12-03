@@ -1,0 +1,26 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "ID",
+  "pais": "ID",
+  "url": "https://www.gov.uk/foreign-travel-advice/indonesia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-09-18",
+      "2026-12-03"
+    ],
+    "mudanca": [
+      "FCDO no longer advises against all travel to volcanoes in Indonesia and will no longer advise against all travel in the event of future volcanic eruptions. FCDO have added new information about volcanoes in Indonesia, including information from the local authorities who enforce exclusion zones on a number of volcanically active sites (See ‘Warnings and insurance’ and ‘Safety and security’ pages).",
+      "Reports of protests and travel disruption in the Papua region (Warnings and insurance)"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Volcanic eruptions",
+      "depois": "Protests in the Papua region\nSince 1 December, there are reports of protests and travel disruption in the Papua region. You should follow local authority advice, check for road and airport closures, and avoid large gatherings while demonstrations are ongoing.\nVolcanic eruptions"
+    }
+  ],
+  "hash_antes": "bd5c8b77a056a2a90f407a4911cd2eacc8c63a0494526ff945cf630be1070b71",
+  "hash_depois": "a57e12c4a501cbbac0ad915939a9d5234a9145d8d676b747234e255146ebb78d",
+  "coletado_em": "2026-12-03T07:17:39Z"
+}

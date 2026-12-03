@@ -1,0 +1,17 @@
+{
+  "fonte": "ca_gac",
+  "chave": "MN",
+  "pais": "MN",
+  "url": "https://travel.gc.ca/destinations/mongolia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-10-09",
+      "2026-12-02"
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "6a8f979e85e2808baf7dd82d45c71bf1fd6e8dd3a0977d62d14c199ca46c02e7",
+  "hash_depois": "e74df663b442e08546e63e7eb379a175d3e7a24c6c1c0d2a31c0893abc57cb2e",
+  "coletado_em": "2026-12-03T07:17:39Z"
+}
