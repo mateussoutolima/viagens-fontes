@@ -1,0 +1,11 @@
+{
+  "fonte": "usgs",
+  "chave": "us6000ufaf",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf",
+  "tipo": "nova",
+  "campos": {},
+  "trechos": [],
+  "hash_antes": null,
+  "hash_depois": "f4468e4ba9afc393033f295dd241d2c07f8966e87dd9e892003cf30b3a659ccb",
+  "coletado_em": "2026-12-03T13:46:03Z"
+}
