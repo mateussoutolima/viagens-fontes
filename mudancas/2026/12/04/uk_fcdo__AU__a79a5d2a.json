@@ -1,0 +1,26 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "AU",
+  "pais": "AU",
+  "url": "https://www.gov.uk/foreign-travel-advice/australia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-03-19",
+      "2026-12-04"
+    ],
+    "mudanca": [
+      "Updated information about global travel impacts due to escalation in the Middle East (‘Warnings and insurance’ page).",
+      "Updated information about heightened police presence at events commemorating Chanukah and the one-year anniversary of the Bondi terror attack (‘Warnings and insurance’ page)."
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Global travel impacts due to escalation in the Middle East\nEscalation in the Middle East has caused widespread travel disruption, including airspace closures, delayed and cancelled flights.\nYour travel plans may be affected, even if your destination is not in the Middle East. Before you travel:\ncheck travel advice for any countries or territories you are transiting through\ncheck for the latest updates from your airline or tour operator\nreview your travel insurance policy for coverage\nmonitor local and international media for the latest information and sign up for travel advice email alerts\nBushfires in Australia\nThere is a higher risk of bushfires in Australia during the spring and summer seasons, from October to February. For advice, visit the bushfires section on the safety and security page .",
+      "depois": "Heightened police presence at events commemorating Chanukah and the one-year anniversary of the Bondi terror attack\nThere will be a heightened police presence in Sydney and across New South Wales from 4 to 14 December, including at high-profile events commemorating Chanukah and the one-year anniversary of the Bondi terror attack. Thousands of people are expected to gather at events during this period.\nThe Jewish community in Australia has been advised that there is an increased risk of attacks during this period.\nAttacks could be indiscriminate, including in places visited by foreign nationals. You should be vigilant, keep up to date with local media reports and follow the advice of local authorities.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad.\nSee the Australian government’s national terrorism threat level .\nBushfires and heatwaves in Australia\nThere is a higher risk of bushfires in Australia during the spring and summer seasons, from October to February. For advice, visit the bushfires section on the safety and security page ."
+    }
+  ],
+  "hash_antes": "eb673a20a1aa62bfad4db47942de19f156c221f938ba3f38462e8b878ed51a15",
+  "hash_depois": "a79a5d2a66c769ad522ab9d1721f55c80a0bcdc4d961cc33b7a4d2786377e992",
+  "coletado_em": "2026-12-04T20:49:27Z"
+}
