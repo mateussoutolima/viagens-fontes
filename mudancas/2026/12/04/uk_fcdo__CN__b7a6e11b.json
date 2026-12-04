@@ -1,0 +1,17 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "CN",
+  "pais": "CN",
+  "url": "https://www.gov.uk/foreign-travel-advice/china",
+  "tipo": "textual",
+  "campos": {},
+  "trechos": [
+    {
+      "antes": "This travel advice covers mainland China. See travel advice for the Special Administrative Regions, Hong Kong and Macao .\nFlash floods along the Nepal-China border\nOn 26 August 2026, heavy flooding and landslides have caused widespread damage in Gyirong County in Shigatse, Tibet, near the Nepal border. Buildings, roads, other transport and communications infrastructure have been severely damaged.\nThe Chinese authorities and emergency services are responding. The authorities have warned of the risk of further flooding. The situation may change rapidly. Stay away from affected areas where possible. If you are travelling in the region, follow the advice of the Chinese government and local authorities and be alert to the changing situation.\nIf you are affected and need assistance from the UK government, call:\nFrom China: +86 (0) 10 5192 4000\nFrom the UK: +44 (0)20 7008 5000\nTyphoons",
+      "depois": "This travel advice covers mainland China. See travel advice for the Special Administrative Regions, Hong Kong and Macao .\nTyphoons"
+    }
+  ],
+  "hash_antes": "fd27904c961fd50bd129b2703f1a00d694a5fb35d4f82f36caf317d760990972",
+  "hash_depois": "b7a6e11b0a2192c967ad0ede6d5794af8450de06728d5fa138a433316f0f5f6b",
+  "coletado_em": "2026-12-04T07:55:26Z"
+}

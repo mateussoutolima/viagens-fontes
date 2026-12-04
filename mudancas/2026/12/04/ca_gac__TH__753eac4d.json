@@ -1,0 +1,17 @@
+{
+  "fonte": "ca_gac",
+  "chave": "TH",
+  "pais": "TH",
+  "url": "https://travel.gc.ca/destinations/thailand",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-10-13",
+      "2026-12-03"
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "43044d3b12e4001b72e2a14f158038368a0a34de40c849bc47d99fdccca4250a",
+  "hash_depois": "753eac4d9a157b8fb917dacab4bf81fdeb07374bf0e9696ebcc5af09dc0fc91a",
+  "coletado_em": "2026-12-04T07:55:26Z"
+}
