@@ -1,0 +1,22 @@
+{
+  "fonte": "ca_gac",
+  "chave": "ID",
+  "pais": "ID",
+  "url": "https://travel.gc.ca/destinations/indonesia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-12-01",
+      "2026-12-04"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Exercise a high degree of caution (with regional advisories)\nThe Health section was updated - travel health information (Public Health Agency of Canada)",
+      "depois": "Exercise a high degree of caution (with regional advisories)\nRisk level section – updated regional advisory for Indonesian Papua; Safety and security section – updated information on Indonesian Papua"
+    }
+  ],
+  "hash_antes": "5ec113e559d17a6628a57a6bcc90b2ca5057f10276fbe6bb3fc5301ef86c3aa7",
+  "hash_depois": "e7450174f3a58f7b3ccec3aa30001a7894dd7aca0655db412eb4216b974f9bb6",
+  "coletado_em": "2026-12-05T07:44:31Z"
+}
