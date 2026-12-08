@@ -1,9 +1,9 @@
 {
   "grupo": "entrada",
-  "data": "2026-12-07",
-  "primeira_execucao_do_dia": "2026-12-07T23:14:53Z",
+  "data": "2026-12-08",
+  "primeira_execucao_do_dia": "2026-12-08T21:32:53Z",
   "fontes": {
-    "cn_nia_240h": "ok",
+    "cn_nia_240h": "falha",
     "cn_consulado_la_avisos": "ok",
     "ph_etravel_faq": "ok"
   }
