@@ -1,0 +1,26 @@
+{
+  "fonte": "ca_gac",
+  "chave": "CN",
+  "pais": "CN",
+  "url": "https://travel.gc.ca/destinations/china",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-11-24",
+      "2026-12-07"
+    ],
+    "regional": [
+      1,
+      0
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Exercise a high degree of caution (with regional advisories)\nRisk level section – avoid non-essential travel to parts of Gyirong County; Natural disasters and climate section – updated information on severe flash flooding and mudslides in the China-Nepal border area",
+      "depois": "Exercise a high degree of caution\nRisk level section – removal of regional advisory for parts of Gyirong County; Natural disasters and climate section – updated information on severe flash flooding and mudslides in August 2026"
+    }
+  ],
+  "hash_antes": "b185d858d30fce969620f8a8975aed43627123254725fb03f1293e51da15a912",
+  "hash_depois": "0d907e62a443120f27abe6061ab5e5b7cdab65fd58a9cae65d85d7b41c4af0b0",
+  "coletado_em": "2026-12-08T01:59:02Z"
+}
