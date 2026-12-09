@@ -1,0 +1,21 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "KR",
+  "pais": "KR",
+  "url": "https://www.gov.uk/foreign-travel-advice/south-korea",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-05-14",
+      "2026-12-09"
+    ],
+    "mudanca": [
+      "Updated information about submitting e-Arrivals cards when arriving in Korea (‘Entry requirements’ page).",
+      "Updated information on K-ETA exemptions (‘Entry requirements’ page)."
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "764d2a4a842c8fbd44b5fba0b479614f77ea530f268fe0eda0a83c4d88540eec",
+  "hash_depois": "c6ca1dff344f96462173a91fdd8a2e6d9068a9abd3abfdcf872ad37529d166c6",
+  "coletado_em": "2026-12-09T11:20:33Z"
+}
