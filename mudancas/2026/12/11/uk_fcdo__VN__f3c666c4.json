@@ -1,0 +1,21 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "VN",
+  "pais": "VN",
+  "url": "https://www.gov.uk/foreign-travel-advice/vietnam",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-09-21",
+      "2026-12-11"
+    ],
+    "mudanca": [
+      "Addition of information about tropical storm season ('Warnings and insurance') page",
+      "Addition of information about disorderly behaviour ('Safety and Security' page)"
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "3e4dfe92a7ac11c6073eefe7c7278d70b5061c145d9edb69806f4155771d5269",
+  "hash_depois": "f3c666c4b4980add5c3080c2d8956655673c940b990aa8bc7ecdf767d0dc7f2b",
+  "coletado_em": "2026-12-11T15:04:24Z"
+}
