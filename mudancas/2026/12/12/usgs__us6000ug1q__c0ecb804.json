@@ -1,0 +1,16 @@
+{
+  "fonte": "usgs",
+  "chave": "us6000ug1q",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
+  "tipo": "estrutural",
+  "campos": {
+    "nome": [
+      "Sismo M5.6 108 km NNE of Bangkalan, Indonesia",
+      "Sismo M5.6 112 km NNE of Bangkalan, Indonesia"
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "d1bb63378503f5e8f9ad3a344947e2946731ceca427e63b30f0726be731eec57",
+  "hash_depois": "c0ecb80494b10fb19c86ca3fc1797c7e28f4ebe6b8db9c5124cb8b912eb7fa64",
+  "coletado_em": "2026-12-12T22:39:01Z"
+}

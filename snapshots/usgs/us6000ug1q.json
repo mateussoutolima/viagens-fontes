@@ -4,7 +4,7 @@
   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q",
   "campos": {
     "tipo": "EQ",
-    "nome": "Sismo M5.6 108 km NNE of Bangkalan, Indonesia",
+    "nome": "Sismo M5.6 112 km NNE of Bangkalan, Indonesia",
     "alerta": "Green",
     "magnitude": 5.6,
     "paises": "Indonesia",
@@ -14,6 +14,6 @@
     "lat": -6.1
   },
   "texto": "",
-  "coletado_em": "2026-12-06T07:13:26Z",
-  "hash": "d1bb63378503f5e8f9ad3a344947e2946731ceca427e63b30f0726be731eec57"
+  "coletado_em": "2026-12-12T22:39:01Z",
+  "hash": "c0ecb80494b10fb19c86ca3fc1797c7e28f4ebe6b8db9c5124cb8b912eb7fa64"
 }
