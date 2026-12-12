@@ -1,0 +1,36 @@
+{
+  "fonte": "fx_frankfurter",
+  "chave": "BRL",
+  "url": "https://api.frankfurter.dev/v1/latest?base=BRL&symbols=USD,CNY,JPY,PHP,EUR",
+  "tipo": "estrutural",
+  "campos": {
+    "CNY": [
+      "1.1681",
+      "1.1644"
+    ],
+    "EUR": [
+      "0.16128",
+      "0.16109"
+    ],
+    "JPY": [
+      "28.221",
+      "28.097"
+    ],
+    "PHP": [
+      "11.2143",
+      "11.1621"
+    ],
+    "USD": [
+      "0.17507",
+      "0.1743"
+    ],
+    "data": [
+      "2026-12-10",
+      "2026-12-11"
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "f527e2263d2878cb4eb229dffe556e438774c14e6da5433966e159a9ef3112e9",
+  "hash_depois": "a9deecd951fd5eb0fe479a63865cf0bbdd8007a3a4ebb8ebf64d327bac815c7d",
+  "coletado_em": "2026-12-12T03:11:39Z"
+}
