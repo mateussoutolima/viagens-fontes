@@ -1,0 +1,20 @@
+{
+  "fonte": "usgs",
+  "chave": "us6000ug3j",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j",
+  "tipo": "estrutural",
+  "campos": {
+    "magnitude": [
+      5.6,
+      5.5
+    ],
+    "nome": [
+      "Sismo M5.6 D'Entrecasteaux Islands region",
+      "Sismo M5.5 D'Entrecasteaux Islands region"
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "5b52f6303327d14f0ed14464dd3835c58b2428bf5b7650beffa3bab067eda728",
+  "hash_depois": "cf322cdc9015bba49a4c0bb156a17d20a66d3299768a1ce8ecda7a20396bda23",
+  "coletado_em": "2026-12-14T17:10:28Z"
+}
