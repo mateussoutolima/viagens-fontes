@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u6me",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.7 Rat Islands, Aleutian Islands, Alaska",
+    "alerta": "Green",
+    "magnitude": 5.7,
+    "paises": "Alaska",
+    "de": "2026-12-16",
+    "ate": "2026-12-16",
+    "lon": 178.2,
+    "lat": 52.3
+  },
+  "texto": "",
+  "coletado_em": "2026-12-16T23:56:03Z",
+  "hash": "b4947c207b7c5d37a4122c1b8b33998155c32e237f07215f6702834986ef7212"
+}
