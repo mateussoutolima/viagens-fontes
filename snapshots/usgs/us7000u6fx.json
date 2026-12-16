@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u6fx",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.7 Bonin Islands, Japan region",
+    "alerta": "Green",
+    "magnitude": 5.7,
+    "paises": "Japan region",
+    "de": "2026-12-16",
+    "ate": "2026-12-16",
+    "lon": 138.9,
+    "lat": 27.4
+  },
+  "texto": "",
+  "coletado_em": "2026-12-16T06:46:01Z",
+  "hash": "c038238c31a9d56224813fffce1c4b82da50d7a07c16ae286bad1607312672f0"
+}
