@@ -1,0 +1,16 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u6me",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6me",
+  "tipo": "estrutural",
+  "campos": {
+    "lat": [
+      52.3,
+      52.4
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "b4947c207b7c5d37a4122c1b8b33998155c32e237f07215f6702834986ef7212",
+  "hash_depois": "f9a8855b8a8811b46fb2a83921cffd054ca4510071c77db7b9437be1fef42eb0",
+  "coletado_em": "2026-12-17T05:37:33Z"
+}
