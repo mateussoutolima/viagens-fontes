@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u727",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M7.1 East of Hokkaido, Japan",
+    "alerta": "Yellow",
+    "magnitude": 7.1,
+    "paises": "Japan",
+    "de": "2026-12-18",
+    "ate": "2026-12-18",
+    "lon": 147.6,
+    "lat": 44
+  },
+  "texto": "",
+  "coletado_em": "2026-12-18T14:54:50Z",
+  "hash": "7bd02aa72838da7650d02e1afde03602a27f903ef911ba63c2fbfdd08bae822f"
+}
