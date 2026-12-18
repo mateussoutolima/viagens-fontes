@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u6yx",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.9 76 km SSW of Ende, Indonesia",
+    "alerta": "Green",
+    "magnitude": 5.9,
+    "paises": "Indonesia",
+    "de": "2026-12-18",
+    "ate": "2026-12-18",
+    "lon": 121.4,
+    "lat": -9.5
+  },
+  "texto": "",
+  "coletado_em": "2026-12-18T07:58:53Z",
+  "hash": "dff4ffbe6650f1bec3f44193a36308b38aee4b5410fd8d458a20fb019af9110a"
+}
