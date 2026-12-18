@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u76p",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.6 244 km N of Saipan, Northern Mariana Islands",
+    "alerta": "Green",
+    "magnitude": 5.6,
+    "paises": "Northern Mariana Islands",
+    "de": "2026-12-18",
+    "ate": "2026-12-18",
+    "lon": 146,
+    "lat": 17.4
+  },
+  "texto": "",
+  "coletado_em": "2026-12-18T23:30:02Z",
+  "hash": "3ec27813436510ff101a9733bce3384e8c680f00f1f4a894001bcdff9d741d3b"
+}
