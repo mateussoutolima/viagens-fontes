@@ -1,0 +1,26 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "JP",
+  "pais": "JP",
+  "url": "https://www.gov.uk/foreign-travel-advice/japan",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "mudanca": [
+      "Earthquake in Hokkaido and northeastern Japan on 18 December; Risk of another major earthquake in the region (Warnings and insurance)",
+      "Earthquake in Hokkaido and northeastern Japan on 18 December; Risk of another major earthquake in 182 municipalities in Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures ('Warnings and insurance' page)"
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "A magnitude 7.2 earthquake struck eastern Hokkaido in Japan on 18 December 2026.\nThe Japanese Meteorological Agency (JMA) has issued an advisory warning of an increased possibility of another major earthquake in the region extending from eastern Hokkaido to the Sanriku coast of northeastern Japan. Residents and visitors in these regions of Japan should remain vigilant and follow guidance from local authorities.\nFollow local news updates and see JMA advice on how to prepare for a megaquake and stay safe .",
+      "depois": "A magnitude 7.2 earthquake struck eastern Hokkaido in Japan on 18 December 2026.\nThe Japanese Meteorological Agency (JMA) has issued an advisory warning of an increased possibility of another major earthquake. It covers 182 municipalities in Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures. Residents and visitors in these regions of Japan should remain vigilant and follow guidance from local authorities.\nFollow local news updates and see JMA advice on how to prepare for a megaquake and stay safe ."
+    }
+  ],
+  "hash_antes": "0772269a506de88f97c7d7f52046fdd4fc9f353a0c326de6b6bdf9833f987bbc",
+  "hash_depois": "f3e0c3dbaed55e77e7ec3a426604aa55601e343db0f9536debcba86bf5d7769f",
+  "coletado_em": "2026-12-19T12:04:39Z"
+}
