@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u78j",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.7 252 km SE of Masohi, Indonesia",
+    "alerta": "Green",
+    "magnitude": 5.7,
+    "paises": "Indonesia",
+    "de": "2026-12-19",
+    "ate": "2026-12-19",
+    "lon": 130.4,
+    "lat": -5.1
+  },
+  "texto": "",
+  "coletado_em": "2026-12-19T09:00:28Z",
+  "hash": "1645891ccfe9a562d01cae3efb680473907e1ebb640286b0f6f5c1c35859f21b"
+}
