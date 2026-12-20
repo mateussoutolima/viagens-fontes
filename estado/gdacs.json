@@ -1,5 +1,6 @@
 {
   "fonte": "gdacs",
-  "estado": "ok",
-  "desde": "2026-12-19T22:28:48Z"
+  "estado": "falha",
+  "desde": "2026-12-20T21:23:42Z",
+  "erro": "The operation was aborted due to timeout"
 }
