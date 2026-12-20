@@ -1,0 +1,11 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u5ua",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+  "tipo": "nova",
+  "campos": {},
+  "trechos": [],
+  "hash_antes": null,
+  "hash_depois": "2fe8a1eb4f7e75db25f7c1509515db60fef8e32aaff675f266966b715ca455ff",
+  "coletado_em": "2026-12-20T13:11:04Z"
+}

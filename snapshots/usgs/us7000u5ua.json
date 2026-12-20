@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u5ua",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.5 187 km NW of Tobelo, Indonesia",
+    "alerta": "Green",
+    "magnitude": 5.5,
+    "paises": "Indonesia",
+    "de": "2026-12-12",
+    "ate": "2026-12-12",
+    "lon": 126.7,
+    "lat": 2.8
+  },
+  "texto": "",
+  "coletado_em": "2026-12-20T13:11:04Z",
+  "hash": "2fe8a1eb4f7e75db25f7c1509515db60fef8e32aaff675f266966b715ca455ff"
+}
