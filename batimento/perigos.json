@@ -1,9 +1,9 @@
 {
   "grupo": "perigos",
-  "data": "2026-12-19",
-  "primeira_execucao_do_dia": "2026-12-19T02:35:49Z",
+  "data": "2026-12-20",
+  "primeira_execucao_do_dia": "2026-12-20T01:23:31Z",
   "fontes": {
-    "gdacs": "falha",
+    "gdacs": "ok",
     "usgs": "ok",
     "ph_pagasa_boletim": "ok"
   }
