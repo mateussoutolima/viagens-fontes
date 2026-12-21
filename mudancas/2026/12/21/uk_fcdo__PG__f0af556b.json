@@ -1,0 +1,26 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "PG",
+  "pais": "PG",
+  "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-12-02",
+      "2026-12-21"
+    ],
+    "mudanca": [
+      "New information about the El Niño climate event, including the risk of extreme and unpredictable weather and disruption (See ‘Extreme weather and natural disasters’ on the ‘Safety and security’ page).",
+      "New information about El Niño and water shortages in Papua New Guinea (‘Safety and security’ page)."
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Find out more about why FCDO advises against travel .\nInterruptions to water and electricity supply\nPapua New Guinea can experience interruptions in the supply of water and electricity to urban centres. The water supplier to Port Moresby, Water PNG, completed some planned maintenance works in mid-August.\nConsider personal preparedness and regularly check media updates from Water PNG for the latest information.\nGlobal travel impacts due to escalation in the Middle East",
+      "depois": "Find out more about why FCDO advises against travel .\nGlobal travel impacts due to escalation in the Middle East"
+    }
+  ],
+  "hash_antes": "f01518d6f0b88f35ad703ab540c28554cf47c4dc95fef60d1fa25038800c7a53",
+  "hash_depois": "f0af556b6491db227865d6d0d5904624a3930c1d3e279100389bc06b14e264df",
+  "coletado_em": "2026-12-21T15:18:06Z"
+}

@@ -1,5 +1,6 @@
 {
   "fonte": "ca_gac",
-  "estado": "ok",
-  "desde": "2026-11-23T07:37:24Z"
+  "estado": "falha",
+  "desde": "2026-12-21T15:18:06Z",
+  "erro": "fetch failed"
 }
