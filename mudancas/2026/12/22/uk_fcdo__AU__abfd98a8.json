@@ -1,0 +1,26 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "AU",
+  "pais": "AU",
+  "url": "https://www.gov.uk/foreign-travel-advice/australia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-12-04",
+      "2026-12-21"
+    ],
+    "mudanca": [
+      "Updated information about heightened police presence at events commemorating Chanukah and the one-year anniversary of the Bondi terror attack (‘Warnings and insurance’ page).",
+      "Removal of information about heightened police presence ('Warnings and insurance' page)."
+    ]
+  },
+  "trechos": [
+    {
+      "antes": "Heightened police presence at events commemorating Chanukah and the one-year anniversary of the Bondi terror attack\nThere will be a heightened police presence in Sydney and across New South Wales from 4 to 14 December, including at high-profile events commemorating Chanukah and the one-year anniversary of the Bondi terror attack. Thousands of people are expected to gather at events during this period.\nThe Jewish community in Australia has been advised that there is an increased risk of attacks during this period.\nAttacks could be indiscriminate, including in places visited by foreign nationals. You should be vigilant, keep up to date with local media reports and follow the advice of local authorities.\nUK Counter Terrorism Policing has information and advice on staying safe and what to do in the event of a terrorist attack. Find out how to reduce your risk from terrorism while abroad.\nSee the Australian government’s national terrorism threat level .\nBushfires and heatwaves in Australia",
+      "depois": "Bushfires and heatwaves in Australia"
+    }
+  ],
+  "hash_antes": "a79a5d2a66c769ad522ab9d1721f55c80a0bcdc4d961cc33b7a4d2786377e992",
+  "hash_depois": "abfd98a87f3a15fd53a8a3abca6bf812cc6f7d906e13721bb06a4b78a949763b",
+  "coletado_em": "2026-12-22T00:34:36Z"
+}
