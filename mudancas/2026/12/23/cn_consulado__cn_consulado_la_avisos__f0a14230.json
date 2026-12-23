@@ -1,0 +1,17 @@
+{
+  "fonte": "cn_consulado",
+  "chave": "cn_consulado_la_avisos",
+  "pais": "CN",
+  "url": "https://losangeles.china-consulate.gov.cn/eng/visa/Notice/",
+  "tipo": "textual",
+  "campos": {},
+  "trechos": [
+    {
+      "antes": "(2026-09-17)\n· Visa Office Close on November 26-27,2026",
+      "depois": "(2026-09-17)\n· Notice on the Closure of the Visa Office on December 25, 2026 and January 1, 2027\n(2026-12-22)\n· Notice on Extension of Visa-Fee Reduction\n(2026-12-22)\n· Visa Office Close on November 26-27,2026"
+    }
+  ],
+  "hash_antes": "1db28f4481a2fa360dfb75c47bd6c4fadb3707c3294cf926ac7dee612f1d5f5b",
+  "hash_depois": "f0a14230a69cff22b05457cafc9e15f9a18482a4fc3db6b7a6341ca0bd4ed9ec",
+  "coletado_em": "2026-12-23T16:51:04Z"
+}
