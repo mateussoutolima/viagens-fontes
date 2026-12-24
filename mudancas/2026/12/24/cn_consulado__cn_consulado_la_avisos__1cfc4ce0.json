@@ -1,0 +1,17 @@
+{
+  "fonte": "cn_consulado",
+  "chave": "cn_consulado_la_avisos",
+  "pais": "CN",
+  "url": "https://losangeles.china-consulate.gov.cn/eng/visa/Notice/",
+  "tipo": "textual",
+  "campos": {},
+  "trechos": [
+    {
+      "antes": "(2025-09-18)\n· 2026 Holiday Schedule for the Visa and Passport Office of the Chinese Consulate General in LA\n(2025-12-09)\n· Travel to China, All You Need to Know",
+      "depois": "(2025-09-18)\n· 2027 Holiday Schedule for the Visa and Passport Office of the Chinese Consulate General in LA\n(2026-12-23)\n· Travel to China, All You Need to Know"
+    }
+  ],
+  "hash_antes": "f0a14230a69cff22b05457cafc9e15f9a18482a4fc3db6b7a6341ca0bd4ed9ec",
+  "hash_depois": "1cfc4ce0933f0a8e7ea87e185ef136eff864513b0dfae291891149bb56706947",
+  "coletado_em": "2026-12-24T16:49:44Z"
+}
