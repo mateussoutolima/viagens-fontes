@@ -1,5 +1,6 @@
 {
   "fonte": "cn_nia_240h",
-  "estado": "ok",
-  "desde": "2026-12-10T00:20:48Z"
+  "estado": "falha",
+  "desde": "2026-12-25T16:49:27Z",
+  "erro": "fetch failed"
 }
