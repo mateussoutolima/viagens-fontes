@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u8jv",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.5 199 km N of Palu, Indonesia",
+    "alerta": "Green",
+    "magnitude": 5.5,
+    "paises": "Indonesia",
+    "de": "2026-12-25",
+    "ate": "2026-12-25",
+    "lon": 119.9,
+    "lat": 0.9
+  },
+  "texto": "",
+  "coletado_em": "2026-12-26T01:41:05Z",
+  "hash": "90fde8e1f0d8fec305aec2a57508fea9b944a91e0035794011d7bacd51a3f028"
+}
