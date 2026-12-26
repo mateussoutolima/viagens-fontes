@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u8pf",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8pf",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.5 190 km SSE of Baubau, Indonesia",
+    "alerta": "Green",
+    "magnitude": 5.5,
+    "paises": "Indonesia",
+    "de": "2026-12-26",
+    "ate": "2026-12-26",
+    "lon": 123.5,
+    "lat": -7
+  },
+  "texto": "",
+  "coletado_em": "2026-12-26T23:30:15Z",
+  "hash": "1e1694fda6edf2d15899bc9cd843970a86d0b6b8950aaa86159b302989d1e68d"
+}
