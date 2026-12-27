@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u8wl",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M5.8 225 km WSW of Kavieng, Papua New Guinea",
+    "alerta": null,
+    "magnitude": 5.8,
+    "paises": "Papua New Guinea",
+    "de": "2026-12-27",
+    "ate": "2026-12-27",
+    "lon": 149,
+    "lat": -3.5
+  },
+  "texto": "",
+  "coletado_em": "2026-12-27T22:06:28Z",
+  "hash": "32dd5cdfbc42c5a889eb40ca21b63872082ba81d8f470bcaae91cf33f273bd93"
+}
