@@ -4,16 +4,16 @@
   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
   "campos": {
     "tipo": "EQ",
-    "nome": "Sismo M5.8 217 km SE of Lorengau, Papua New Guinea",
+    "nome": "Sismo M5.8 211 km SE of Lorengau, Papua New Guinea",
     "alerta": "Green",
     "magnitude": 5.8,
     "paises": "Papua New Guinea",
     "de": "2026-12-27",
     "ate": "2026-12-27",
     "lon": 148.7,
-    "lat": -3.4
+    "lat": -3.3
   },
   "texto": "",
-  "coletado_em": "2026-12-27T22:06:28Z",
-  "hash": "5fafa0d9da3a93c7750dbb8b8b0387f7ff77911af89267b69ad444440569b7c1"
+  "coletado_em": "2026-12-28T02:19:06Z",
+  "hash": "695dbce8ee867272dbf07facaebe7a78b2e6e2ae07d5a3ab3dd1849b76d1291a"
 }
