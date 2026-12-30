@@ -10,11 +10,11 @@
     "paises": "China",
     "de": "2026-12-26",
     "ate": "2026-12-26",
-    "atual": true,
+    "atual": false,
     "lon": 105.6,
     "lat": 29.1
   },
   "texto": "",
-  "coletado_em": "2026-12-26T15:13:28Z",
-  "hash": "55f90223ffec4c0ea803808e22df08a7dd15ff5ac6305d253f75a0a76569a3fa"
+  "coletado_em": "2026-12-30T16:55:16Z",
+  "hash": "aa3e1b76e41de005f28cd176193a960b6b214258a1ce9eb53b3aacd50d6cb10c"
 }
