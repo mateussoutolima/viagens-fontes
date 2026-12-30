@@ -1,0 +1,21 @@
+{
+  "fonte": "uk_fcdo",
+  "chave": "MN",
+  "pais": "MN",
+  "url": "https://www.gov.uk/foreign-travel-advice/mongolia",
+  "tipo": "estrutural",
+  "campos": {
+    "atualizado_em": [
+      "2026-08-07",
+      "2026-12-30"
+    ],
+    "mudanca": [
+      "New information on fuel shortages in Mongolia (‘Warnings and insurance’ page).",
+      "Updated information about visiting Mongolia without a visa for tourism purposes (see ‘Visa requirements’ on the ‘Entry requirements’ page)."
+    ]
+  },
+  "trechos": [],
+  "hash_antes": "90fd04b6002902353134580c0a55faf8024e7d47b67ee22d523d24ea0795be0a",
+  "hash_depois": "e019d97244c56c9dd3ddfa5aee4f123a8e8040ac772f7546473ce951a6f19341",
+  "coletado_em": "2026-12-30T19:30:21Z"
+}
