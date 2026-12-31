@@ -3,14 +3,14 @@
   "chave": "BRL",
   "url": "https://api.frankfurter.dev/v1/latest?base=BRL&symbols=USD,CNY,JPY,PHP,EUR",
   "campos": {
-    "data": "2026-12-30",
-    "CNY": "1.1746",
-    "EUR": "0.16638",
-    "JPY": "28.655",
-    "PHP": "11.3428",
-    "USD": "0.17631"
+    "data": "2026-12-31",
+    "CNY": "1.1659",
+    "EUR": "0.16523",
+    "JPY": "28.438",
+    "PHP": "11.2414",
+    "USD": "0.1749"
   },
   "texto": "",
-  "coletado_em": "2026-12-30T17:35:02Z",
-  "hash": "59cf8984fecca4ef0cc1505a2553e3920ada83ecbc68ba40a3a2ffec4969f322"
+  "coletado_em": "2026-12-31T17:47:55Z",
+  "hash": "d62c88286f911d208ad753527e894ed9dcd9f0e2ca1655099e052a807d0d978c"
 }
