@@ -1,0 +1,19 @@
+{
+  "fonte": "usgs",
+  "chave": "us7000u9hv",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+  "campos": {
+    "tipo": "EQ",
+    "nome": "Sismo M6 144 km S of Boyolangu, Indonesia",
+    "alerta": "Green",
+    "magnitude": 6,
+    "paises": "Indonesia",
+    "de": "2026-12-31",
+    "ate": "2026-12-31",
+    "lon": 111.8,
+    "lat": -9.4
+  },
+  "texto": "",
+  "coletado_em": "2026-12-31T03:33:17Z",
+  "hash": "5333df004e09fc0703c31916ae689899dd40ef91687c7952800342dfec8ed136"
+}
